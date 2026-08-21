@@ -456,7 +456,7 @@ Code Mode 是第三条工具路径（相对 Direct function call 与 MCP）：�
 
 | 目录 | package | 层 | 职责 |
 |---|---|---|---|
-| `core` | `codex-core` | L3 | Agent 运行时：`ThreadManager`、`Session`、turn、ToolRouter、compact、MCP glue。**尽量别再往里加代码** |
+| `core` | `codex-core` | L3 | Agent 运行时：`ThreadManager`、`Session`、turn、ToolRouter、compact、MCP glue。**尽量别再往里加代码**。内部拆解见 [codex-core-architecture.md](./codex-core-architecture.md) |
 | `core-api` | `codex-core-api` | L3 | 对 `core` 的再导出门面，不是第二套运行时 |
 | `tools` | `codex-tools` | L1 | 模型可见的 `ToolSpec`/`ToolCall`/`ToolExecutor`，以及 MCP/code-mode 适配。不持有 Session |
 | `apply-patch` | `codex-apply-patch` | L1 | 结构化补丁 |

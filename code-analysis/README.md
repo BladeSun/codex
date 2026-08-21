@@ -7,6 +7,7 @@
 | 文档 | 内容 |
 |---|---|
 | [codex-rs-crate-architecture.md](./codex-rs-crate-architecture.md) | `codex-rs` 全部 crate 的分层、职责、合并项说明，以及 Mermaid 架构图 |
+| [codex-core-architecture.md](./codex-core-architecture.md) | `codex-core` 内部：Session / turn / 工具管线 / 上下文 / 模块清单 |
 
 统计口径（以写文档时的 `codex-rs/Cargo.toml` 为准）：
 
